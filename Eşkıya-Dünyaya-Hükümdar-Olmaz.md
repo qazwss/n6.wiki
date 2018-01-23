@@ -1,0 +1,2 @@
+Arkadaşlar bu site güzele benziyor. dizileri günü günüe yayınlyırlar. edho nun da 88.bölümünü hd olarak yayınlamıştır. 
+[eşkıya dünyaya hükümdar olmaz 88.bölüm indir](http://indir.ninja/diziler/eskiya-dunyaya-hukumdar-olmaz-88-bolum-23-01-2018-720p-tek-link-indir/)
